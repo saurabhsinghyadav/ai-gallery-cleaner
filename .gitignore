@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+
+# Virtual Environment
+.venv/
+
+# IDE
+.vscode/
+
+# Project specific
+Duplicates/
+restore_log.txt
+
+# UV
+uv.exe
+
+# Original Program
+python_program.py
